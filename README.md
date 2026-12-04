@@ -2,6 +2,8 @@
 
 A visual, step-by-step learning centre for quantum computing beginners.
 
+**Live demo: https://sabitertan.github.io/quanta-learn/**
+
 ```bash
 npm install
 npm run dev      # http://localhost:5173
