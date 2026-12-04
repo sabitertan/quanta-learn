@@ -162,7 +162,7 @@ export function NoiseLesson() {
         </div>
       </Section>
 
-      <Section title="Comparing hardware types" kicker="Know their hardware">
+      <Section title="Comparing hardware types" kicker="Hardware landscape">
         <div className="table-wrap">
           <table className="table">
             <thead>
@@ -206,7 +206,7 @@ export function NoiseLesson() {
             </tbody>
           </table>
         </div>
-        <p className="muted small">Typical orders of magnitude — check a company's latest papers before an interview.</p>
+        <p className="muted small">Typical orders of magnitude — check recent papers for current numbers.</p>
       </Section>
     </>
   );

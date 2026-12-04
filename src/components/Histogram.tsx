@@ -40,7 +40,7 @@ export function Histogram({ counts, n, expected, hideZero }: Props) {
 export function useShotRunner(n: number) {
   const [counts, setCounts] = useState<number[]>(() => new Array(1 << n).fill(0));
   const [running, setRunning] = useState(false);
-  const timer = useRef<number>();
+  const timer = useRef<number | undefined>(undefined);
 
   useEffect(() => {
     setCounts(new Array(1 << n).fill(0));

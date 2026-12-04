@@ -16,7 +16,6 @@ npm run build    # static site in dist/
   many qubits / state vector · entanglement · circuit lab · Grover · noise & T1/T2 · error correction
 - **Circuit lab** (`#/lab`): place gates on up to 4 qubits, step through with animation, and see
   each qubit's Bloch sphere, the full state vector, the step as a 2ⁿ×2ⁿ matrix, and measurement histograms.
-- **Interview prep** (`#/interview`): 10 common questions with model answers linked to lessons.
 
 ## How it works
 `src/quantum/` is a small state-vector simulator (complex numbers, gates, circuits).

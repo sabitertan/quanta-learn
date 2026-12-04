@@ -291,11 +291,11 @@ export function RegisterLesson() {
         <TensorDemo />
         <Callout tone="purple" title="Reading order in this course">
           In a ket like <M>|01⟩</M>, the left digit is <b>q0</b> and the right digit is <b>q1</b>. (Qiskit uses the
-          reverse order — a classic interview gotcha.)
+          reverse order — easy to trip over.)
         </Callout>
       </Section>
 
-      <Section title="Why simulating 50 qubits is so hard" kicker="Interview favourite">
+      <Section title="Why simulating 50 qubits is so hard" kicker="The exponential wall">
         <p>
           <b>n</b> qubits need <b>2ⁿ</b> amplitudes. Every extra qubit doubles the memory a classical computer needs to
           store the state:

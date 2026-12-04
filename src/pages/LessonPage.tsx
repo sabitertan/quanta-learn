@@ -34,9 +34,6 @@ export function LessonPage({ id }: { id: string }) {
               {l.title}
             </a>
           ))}
-          <a href="#/interview" className="side-link">
-            <span className="side-num accent-red">★</span>Interview prep
-          </a>
         </nav>
       </aside>
       <article className="lesson" key={lesson.id}>
@@ -65,8 +62,8 @@ export function LessonPage({ id }: { id: string }) {
               Next: {next.title} →
             </button>
           ) : (
-            <button className="btn" onClick={() => go('/interview')}>
-              Finish: interview prep →
+            <button className="btn" onClick={() => go('/lab')}>
+              Finish: open the circuit lab →
             </button>
           )}
         </div>

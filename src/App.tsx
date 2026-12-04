@@ -2,7 +2,6 @@ import { CircuitBuilder } from './components/CircuitBuilder';
 import { useHashRoute } from './hooks';
 import { LESSONS } from './lessons';
 import { Home } from './pages/Home';
-import { Interview } from './pages/Interview';
 import { LessonPage } from './pages/LessonPage';
 import { isComplete, useProgress } from './progress';
 
@@ -28,7 +27,6 @@ export default function App() {
   const m = route.match(/^\/lesson\/([\w-]+)/);
   if (m) page = <LessonPage id={m[1]} />;
   else if (route.startsWith('/lab')) page = <Lab />;
-  else if (route.startsWith('/interview')) page = <Interview />;
   else page = <Home />;
 
   const at = (p: string) => (route === p || (p !== '/' && route.startsWith(p)) ? 'active' : '');
@@ -46,9 +44,6 @@ export default function App() {
           </a>
           <a href="#/lab" className={at('/lab')}>
             Circuit lab
-          </a>
-          <a href="#/interview" className={at('/interview')}>
-            Interview prep
           </a>
         </div>
         <div className="nav-progress" title="Lessons completed">

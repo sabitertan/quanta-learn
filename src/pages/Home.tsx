@@ -92,11 +92,6 @@ export function Home() {
             </button>
           );
         })}
-        <button className="lesson-card card accent-red" onClick={() => go('/interview')}>
-          <div className="eyebrow">Bonus · Careers</div>
-          <h3>10 interview questions</h3>
-          <p className="muted">Practise answers that link straight back to the lessons.</p>
-        </button>
       </div>
       {done > 0 && (
         <div className="center" style={{ marginTop: 24 }}>

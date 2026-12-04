@@ -185,7 +185,7 @@ export function GroverLesson() {
             </tbody>
           </table>
         </div>
-        <Callout tone="lime" title="Interview one-liner">
+        <Callout tone="lime" title="In one sentence">
           “Grover gives a quadratic speed-up — about √N oracle calls instead of N — because each round rotates the state
           a little closer to the answer via interference.”
         </Callout>
