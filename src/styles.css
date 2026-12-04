@@ -412,3 +412,48 @@ li { margin: 0.25em 0; }
   .nav-progress { display: none; }
   .topbar { padding: 10px 16px; gap: 12px; }
 }
+
+/* ---------- crack your RSA ---------- */
+.rsa-hero { margin-bottom: 8px; }
+.rsa-primes { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-end; }
+.rsa-primes .eyebrow { margin-bottom: 6px; }
+.rsa-keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin: 16px 0 8px; }
+.rsa-key { padding: 12px 14px; border-radius: 10px; border: 1px solid var(--line); background: rgba(30, 34, 52, 0.5); display: flex; flex-direction: column; gap: 4px; font-size: 15px; }
+.rsa-key.public { border-left: 3px solid var(--c-primary); }
+.rsa-key.private { border-left: 3px solid var(--c-light); }
+.rsa-input { display: flex; flex-direction: column; gap: 6px; max-width: 420px; }
+.rsa-input input { font: 600 18px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text); background: rgba(30, 34, 52, 0.6); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.rsa-input input:focus { outline: none; border-color: var(--c-primary); }
+.rsa-cipher { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+.rsa-letter { display: flex; flex-direction: column; align-items: center; min-width: 46px; padding: 6px 6px; border-radius: 8px; background: rgba(6, 69, 127, 0.3); border: 1px solid var(--line); line-height: 1.35; }
+.rsa-letter b { color: var(--c-light); font-size: 16px; }
+.rsa-letter.reveal { animation: flipIn 0.5s ease-out both; }
+@keyframes flipIn { from { transform: rotateX(90deg); opacity: 0; } }
+.rsa-step { display: flex; flex-direction: column; gap: 12px; }
+.rsa-step-head { display: flex; gap: 12px; align-items: flex-start; }
+.rsa-num { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--c-primary); color: #fff; font: 700 14px var(--mono); }
+.rsa-chart-wrap { overflow-x: auto; }
+.rsa-chart { width: 100%; min-width: 480px; display: block; }
+.rsa-chart .grow-bar { fill: var(--c-primary); transform-box: fill-box; transform-origin: bottom; animation: growUp 0.5s ease-out both; }
+.rsa-chart .grow-bar.hit { fill: var(--c-light); }
+.rsa-chart .grow-bar.dim { opacity: 0.25; }
+.rsa-chart .grow-bar.spec { fill: var(--c-light); }
+.rsa-chart .tick { fill: var(--muted); font: 10px var(--mono); }
+.rsa-chart .sample-line { stroke: #fff; stroke-width: 1.5; stroke-dasharray: 4 3; }
+.rsa-chart .sample-label { fill: #fff; font: 600 11px var(--mono); }
+@keyframes growUp { from { transform: scaleY(0); } }
+.rsa-math { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-radius: 10px; background: rgba(30, 34, 52, 0.55); border: 1px solid var(--line); font-size: 14px; }
+.rsa-win { border-color: var(--c-light); }
+.rsa-verdict { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 14px; }
+.rsa-scale { margin-top: 10px; }
+.rsa-axis { position: relative; height: 18px; margin-left: 52px; margin-right: 0; font: 10px var(--mono); color: var(--muted); }
+.rsa-axis span { position: absolute; transform: translateX(-50%); }
+.rsa-est { display: grid; grid-template-columns: 44px minmax(120px, 1fr); gap: 4px 8px; align-items: center; margin: 8px 0; }
+.rsa-year { font-size: 13px; }
+.rsa-track { position: relative; height: 14px; background: rgba(168, 196, 236, 0.08); border-radius: 99px; }
+.rsa-bar { height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--c-deep), var(--c-primary)); animation: growRight 0.8s ease-out both; }
+@keyframes growRight { from { width: 0; } }
+.rsa-today { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--c-light); }
+.rsa-est-label { grid-column: 2; color: var(--muted); }
+.rsa-est-label b { color: var(--text); }
+.rsa-chart .hit-dot { fill: var(--c-light); animation: pop 0.3s ease-out both; }
