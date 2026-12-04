@@ -97,6 +97,11 @@ export function Home() {
           <h3>Crack your RSA 🔓</h3>
           <p className="muted">Make a toy RSA key, encrypt a secret, then break it with Shor's algorithm.</p>
         </button>
+        <button className="lesson-card card accent-lime" onClick={() => go('/build')}>
+          <div className="eyebrow">Bonus · 3D game</div>
+          <h3>Qubit Foundry ⛏</h3>
+          <p className="muted">Build a quantum computer block by block, and keep it alive through cosmic rays, power cuts and failing fridges.</p>
+        </button>
       </div>
       {done > 0 && (
         <div className="center" style={{ marginTop: 24 }}>
